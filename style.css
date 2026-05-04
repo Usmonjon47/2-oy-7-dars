@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    list-style: none;
+}
+
+.container {
+    max-width: 90%;
+    margin: 0 auto;
+}
+
+.nav-top {
+    background-color: black;
+
+}
+
+.nav {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.nav-top div {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.nav-button {
+    font-weight: 700;
+    font-size: 20px;
+    background-color: #F1A900;
+    padding: 25px 30px;
+    border: 1px solid transparent;
+}
+
+ul {
+    background-color: #222222;
+    display: flex;
+    color: white;
+    gap: 101px;
+    justify-content: center;
+}
+
+main {
+    background-image: url("./images/bg.png");
+    background-repeat: no-repeat;
+    background-size: cover;
+    text-align: center;
+}
+
+.PC {
+    font-weight: 700;
+    font-size: 40px;
+    background-color: #F1A900;
+    padding: 25px 44px;
+    border: 1px solid transparent;
+    width: 243px;
+
+}
+
+.console {
+    font-weight: 700;
+    font-size: 40px;
+    padding: 25px 25px;
+    background-color: black;
+    color: white;
+    width: 243px;
+
+
+}
+
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 349px;
+    gap: 64px;
+
+}
+
+h1 {
+    font-weight: 700;
+    font-size: 55px;
+    color: white;
+    background-color: #F1A90054;
+    padding: 31px 22px;
+}
+
+.ERANGEL {
+    width: 966px;
+    margin: 0 auto;
+    padding: 31px 22px;
+}
+
+.footer-main {
+    background-color: black;
+}
+
+.foot {
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.rasmlar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 52px;
+}
+.rasmp{
+    margin: 28px 0;
+}
